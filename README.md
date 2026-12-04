@@ -1,5 +1,12 @@
 # Humanizer
+/humanizer
 
+Here's a sample of my writing for voice matching:
+Students with ADHD face a particularly challenging problem in that their struggles are often not visible. If a student fails to meet a deadline, loses focus during a lecture, or fails to finish an exam in time, others may assume that the student is simply not trying hard enough.
+
+Now humanize this text:
+As a college student with ADHD, I have often struggled with long lectures and a large amount of reading. But when information is broken down into smaller sections, or if I am taught through real-life examples, I find it much easier to engage with the material. These experiences have made me think about how universities understand the notion of ability and success in academia. In his article, “What Happens When You’re Disabled but Nobody Can Tell,” Andrew Solomon (2020) talks about how people with invisible disabilities often have a hard time getting others to understand their difficulties. In higher education, this lack of understanding can contribute to the belief that students who struggle are just not trying hard enough. Instead of expecting students with ADHD to constantly adapt to their educational environments, universities should think about how they design these learning spaces.
+	Students with ADHD face a particularly challenging problem in that their struggles are often not visible. If a student fails to meet a deadline, loses focus during a lecture, or fails to finish an exam in time, others may assume that the student is simply not trying hard enough. In his article, Solomon (2020) tells the story of a college student who spent years questioning her own intelligence before finally being diagnosed with ADHD. Being diagnosed helped her understand that her struggles were not a result of her laziness or inability. I was particularly struck by this example because it shows how easily students may internalize the judgments of others. As universities emphasize productivity, independence, and time-management, students with ADHD may begin to see themselves as incapable in academic settings, even though the way courses are structured may be contributing to their difficulties.
 sponsored by [cfo.ai](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
 
 [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
